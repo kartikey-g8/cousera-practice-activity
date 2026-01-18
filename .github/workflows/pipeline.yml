@@ -1,4 +1,4 @@
-name: CI push to ECR Pipeline
+name: pipeline  push to ECR Pipeline
 
 on:
   push:
